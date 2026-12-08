@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0B1220</color>
+    <color name="secondary">#111C2E</color>
+    <color name="card_background">#172438</color>
+
+    <color name="accent">#21D6A3</color>
+    <color name="accent_dark">#13A77D</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#9BA9BB</color>
+
+    <color name="danger">#FF647C</color>
+    <color name="warning">#FFC857</color>
+    <color name="divider">#26364B</color>
+</resources>
